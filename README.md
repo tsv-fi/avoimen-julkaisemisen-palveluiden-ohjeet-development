@@ -9,7 +9,7 @@ Julkinen ohjesivusto löytyy osoitteesta https://tsv-fi.github.io/avoimen-julkai
 
 ## Kieliversiot
 
-Sivusto julkaistaan suomeksi ja englanniksi ([mkdocs-static-i18n](https://github.com/ultrabug/mkdocs-static-i18n)). Englanninkielinen käännös tallennetaan alkuperäisen tiedoston viereen päätteellä `.en.md`, esim. `docs/yleiset/liittyminen.en.md`. Jos käännöstä ei ole, englanninkielinen sivusto näyttää suomenkielisen sivun. Navigaation otsikoiden käännökset ovat `mkdocs.yml`-tiedostossa kohdassa `nav_translations`.
+Sivusto julkaistaan suomeksi ja englanniksi ([mkdocs-static-i18n](https://github.com/ultrabug/mkdocs-static-i18n)). Englanninkielinen käännös tallennetaan alkuperäisen tiedoston viereen päätteellä `.en.md`, esim. `docs/yleiset/liittyminen.en.md`. Englanninkieliseen sivustoon tulevat vain käännetyt sivut. Uusi käännös pitää lisätä myös englanninkieliseen navigaatioon `mkdocs.yml`-tiedostossa (i18n-lisäosan `en`-kielen `nav`-kohta) sekä tarvittaessa etusivulle `docs/index.en.md`.
 
 ## Päivitykset
 
