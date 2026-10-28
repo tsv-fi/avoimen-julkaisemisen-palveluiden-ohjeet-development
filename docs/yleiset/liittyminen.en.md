@@ -68,7 +68,7 @@ After the training and any testing, a site can be set up in the actual Journal.f
 
 The site is initially kept hidden. During this time, only members of the editorial team can view the site. The editorial team first adjusts the settings to match the publisher's editorial policy. Support for this is available in the documentation and from TSV ([tuki@tsv.fi](mailto:tuki@tsv.fi)).
 
-At this stage, a custom [theme](ulkoasu.md) can also be built for the site, as described in a separate guide. It is also worth reading the other instructions for the service: [Open Publishing Services Documentation](../index.md).
+At this stage, a custom [theme](https://tsv-fi.github.io/avoimen-julkaisemisen-palveluiden-ohjeet/yleiset/ulkoasu/) can also be built for the site, as described in a separate guide (in Finnish). It is also worth reading the other instructions for the service: [Open Publishing Services Documentation](../index.md).
 
 Requests to set up the actual site can be sent to tuki@tsv.fi
 
