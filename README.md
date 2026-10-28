@@ -7,6 +7,10 @@ Tämä on tietovarasto, jossa ylläpidetään Tieteellisten seurain valtuuskunna
 
 Julkinen ohjesivusto löytyy osoitteesta https://tsv-fi.github.io/avoimen-julkaisemisen-palveluiden-ohjeet
 
+## Kieliversiot
+
+Sivusto julkaistaan suomeksi ja englanniksi ([mkdocs-static-i18n](https://github.com/ultrabug/mkdocs-static-i18n)). Englanninkielinen käännös tallennetaan alkuperäisen tiedoston viereen päätteellä `.en.md`, esim. `docs/yleiset/liittyminen.en.md`. Jos käännöstä ei ole, englanninkielinen sivusto näyttää suomenkielisen sivun. Navigaation otsikoiden käännökset ovat `mkdocs.yml`-tiedostossa kohdassa `nav_translations`.
+
 ## Päivitykset
 
 Päivitetty käyttöön Mkdocs-pohjainen versio 2026-08-10

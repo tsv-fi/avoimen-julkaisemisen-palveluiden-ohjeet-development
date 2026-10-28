@@ -35,8 +35,7 @@ extra_css:
 
 markdown_extensions:
   - toc:
-      permalink: true
-      title: Sisällys           # korvaa docsify-toc-pluginin
+      permalink: true           # otsikko tulee teeman kielestä (fi: Sisällysluettelo, en: Table of contents)
   - admonition
   - attr_list
   - md_in_html
@@ -45,7 +44,52 @@ markdown_extensions:
 
 plugins:
   - search:
-      lang: fi                  # Lunr-haku suomenkielisellä sanastolla, korvaa docsify/search.js
+      lang: [fi, en]            # Lunr-haku suomen- ja englanninkielisellä sanastolla
+  # Kieliversiot: käännös tallennetaan alkuperäisen viereen päätteellä .en.md
+  # (esim. yleiset/liittyminen.en.md). Jos käännöstä ei ole, englanninkielinen
+  # sivusto näyttää suomenkielisen sivun.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: fi
+          name: Suomi
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: TSV Open Publishing Services Documentation
+          site_description: Documentation for the open publishing services (Journal.fi, Edition.fi) of the Federation of Finnish Learned Societies
+          nav_translations:
+            Liittyminen ja tuki: Joining and support
+            Liittyminen palveluun: Joining the service
+            Tiedotuslista: Mailing list
+            Tukipyynnöt: Support requests
+            UKK: FAQ
+            Palvelujen yhteiset ohjeet: General instructions
+            Aineistojen tuonti: Importing content
+            DOI-tunnisteet: DOI identifiers
+            Päivämäärän ja ajan muotoilu: Date and time formatting
+            Rahoittajatiedot: Funder information
+            Rinnakkaistallennus ja Open Policy Finder: Self-archiving and Open Policy Finder
+            Sivuston navigointi: Site navigation
+            Sivuston ulkoasu: Site appearance
+            Tekijänoikeus ja lisenssit: Copyright and licences
+            Vertaisarviointitunnus: Peer review label
+            Keskeneräisten käsikirjoitusten poisto: Removing incomplete submissions
+            Artikkeleiden näkyvyys: Article visibility
+            DOI ja Journal.fi: DOI and Journal.fi
+            Embargo: Embargo
+            Ennakkojulkaisu: Online first
+            HTML-artikkelit: HTML articles
+            ORCID ja Journal.fi: ORCID and Journal.fi
+            Pikajulkaisu: Quick publishing
+            Tilastot: Statistics
+            Kirjojen julkaisu: Publishing books
+            DOI ja Edition.fi: DOI and Edition.fi
 
 extra:
   social:
