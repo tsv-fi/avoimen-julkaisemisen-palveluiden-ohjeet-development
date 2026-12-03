@@ -24,7 +24,16 @@ jobs:
         with:
           python-version: "3.x"
       - run: pip install -r requirements.txt
+      - name: Kehitysversion asetukset (vain -development-repossa)
+        if: endsWith(github.repository, '-development')
+        run: |
+          sed -i "s|^site_url:.*|site_url: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/|" mkdocs.yml
       - run: mkdocs build
+      - name: Estä hakukoneindeksointi (vain -development-repossa)
+        if: endsWith(github.repository, '-development')
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+          find site -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
