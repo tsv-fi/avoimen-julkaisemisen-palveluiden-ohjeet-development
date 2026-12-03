@@ -35,8 +35,7 @@ extra_css:
 
 markdown_extensions:
   - toc:
-      permalink: true
-      title: Sisällys           # korvaa docsify-toc-pluginin
+      permalink: true           # otsikko tulee teeman kielestä (fi: Sisällysluettelo, en: Table of contents)
   - admonition
   - attr_list
   - md_in_html
@@ -45,7 +44,31 @@ markdown_extensions:
 
 plugins:
   - search:
-      lang: fi                  # Lunr-haku suomenkielisellä sanastolla, korvaa docsify/search.js
+      lang: [fi, en]            # Lunr-haku suomen- ja englanninkielisellä sanastolla
+  # Kieliversiot: käännös tallennetaan alkuperäisen viereen päätteellä .en.md
+  # (esim. yleiset/liittyminen.en.md). Englanninkieliseen sivustoon tulevat vain
+  # käännetyt sivut, joten uusi käännös pitää lisätä myös alla olevaan en-navigaatioon.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: fi
+          name: Suomi
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: TSV Open Publishing Services Documentation
+          site_description: Documentation for the open publishing services (Journal.fi, Edition.fi) of the Federation of Finnish Learned Societies
+          nav:
+            - Joining and support:
+                - Joining the service: yleiset/liittyminen.md
+                - Mailing list: yleiset/tiedotuslista.md
+                - Support requests: yleiset/tukipyynnot.md
+                - FAQ: https://tuki.tsv.fi/kb/faq.php?cid=1
 
 extra:
   social:
